@@ -1,0 +1,16 @@
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+
+*.zip
+__pycache__/
+*.pyc
+.env
+*.env
+.DS_Store
+Thumbs.db
+*.log
+
+backend/inspect_model.py
+
+backend/inspect_model.py
